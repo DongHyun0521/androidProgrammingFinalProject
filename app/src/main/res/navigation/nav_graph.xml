@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.finalproject.HomeFragment"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_incomeFragment"
+            app:destination="@id/incomeFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_expenditureFragment"
+            app:destination="@id/expenditureFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_incomeModifyFragment"
+            app:destination="@id/incomeModifyFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_expenditureModifyFragment"
+            app:destination="@id/expenditureModifyFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/incomeFragment"
+        android:name="com.example.finalproject.IncomeFragment"
+        tools:layout="@layout/fragment_income" >
+        <action
+            android:id="@+id/action_incomeFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/expenditureFragment"
+        android:name="com.example.finalproject.ExpenditureFragment"
+        tools:layout="@layout/fragment_expenditure" >
+        <action
+            android:id="@+id/action_expenditureFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/incomeModifyFragment"
+        android:name="com.example.finalproject.IncomeModifyFragment"
+        tools:layout="@layout/fragment_income_modify" >
+        <action
+            android:id="@+id/action_incomeModifyFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/expenditureModifyFragment"
+        android:name="com.example.finalproject.ExpenditureModifyFragment"
+        tools:layout="@layout/fragment_expenditure_modify" >
+        <action
+            android:id="@+id/action_expenditureModifyFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+</navigation>
