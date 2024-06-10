@@ -40,6 +40,5 @@ class AccountBookAdapter(private val accountBooks: List<AccountBook>) :
             holder.amountTextView.setTextColor(Color.BLACK)
         }
     }
-
     override fun getItemCount(): Int = accountBooks.size
 }
